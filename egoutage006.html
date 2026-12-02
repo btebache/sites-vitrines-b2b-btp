@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terrassements & Raccordements | raccordement-egout.fr</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bleu-tp: #1B263B;
+            --orange-secu: #FF6700;
+            --gris-clair: #F4F4F4;
+            --blanc: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Montserrat', sans-serif; line-height: 1.6; color: var(--bleu-tp); background-color: var(--gris-clair); }
+        
+        nav { background: var(--bleu-tp); padding: 1.2rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; border-bottom: 4px solid var(--orange-secu); }
+        .logo { color: var(--blanc); font-weight: 900; font-size: 1.4rem; text-decoration: none; text-transform: uppercase; }
+        .logo span { color: var(--orange-secu); }
+
+        .hero-tp {
+            background: linear-gradient(rgba(27, 38, 59, 0.85), rgba(27, 38, 59, 0.85)), url('https://unsplash.com'); 
+            background-size: cover; background-position: center; color: white; padding: 100px 5% 120px; text-align: center;
+        }
+        .hero-tp h1 { font-weight: 900; font-size: clamp(1.8rem, 5vw, 3rem); text-transform: uppercase; margin-bottom: 15px; }
+        .hero-tp p { color: var(--orange-secu); font-weight: bold; font-size: 1.2rem; margin-bottom: 30px; }
+        .cta-button { display: inline-block; background: var(--orange-secu); color: white; padding: 18px 35px; text-decoration: none; border-radius: 5px; font-weight: 900; text-transform: uppercase; }
+
+        .section-padding { padding: 60px 5%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 30px; }
+        .service-card { padding: 30px; background: white; border-left: 6px solid var(--orange-secu); box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .gallery-img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; transition: 0.3s; }
+        .gallery-img:hover { transform: scale(1.02); }
+
+        .contact { background: var(--bleu-tp); color: white; padding: 60px 5%; }
+        .contact-container { max-width: 600px; margin: 0 auto; }
+        .contact-form { display: flex; flex-direction: column; gap: 15px; }
+        .contact-form input, .contact-form textarea { padding: 15px; border-radius: 4px; border: none; width: 100%; font-family: inherit; }
+        .contact-form button { background: var(--orange-secu); color: white; padding: 18px; border: none; border-radius: 4px; font-weight: 900; cursor: pointer; text-transform: uppercase; }
+
+        .btn-phone { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-weight: bold; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        footer { text-align: center; padding: 40px; background: #0b111d; color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav><a href="#" class="logo">TERRA<span>PRO</span></a></nav>
+
+    <header class="hero-tp">
+        <h1>Terrassement & Raccordement Égout</h1>
+        <p>Expertise certifiée pour vos travaux d'assainissement</p>
+        <a href="#contact" class="cta-button">Demander mon devis gratuit</a>
+    </header>
+
+    <section class="section-padding">
+        <h2 style="text-align: center; text-transform: uppercase;">Nos Services</h2>
+        <div class="grid">
+            <div class="service-card"><h3>🚧 Égout</h3><p>Raccordement au réseau public et mise en conformité.</p></div>
+            <div class="service-card"><h3>🚜 Excavation</h3><p>Terrassement de précision, fondations et nivellement.</p></div>
+            <div class="service-card"><h3>💧 Assainissement</h3><p>Installation de fosses et gestion des eaux pluviales.</p></div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: #eee;">
+        <h2 style="text-align: center; text-transform: uppercase;">Nos Réalisations</h2>
+        <div class="grid">
+            <img src="https://unsplash.com" alt="Chantier 1" class="gallery-img">
+            <img src="https://unsplash.com" alt="Chantier 2" class="gallery-img">
+            <img src="https://unsplash.com" alt="Chantier 3" class="gallery-img">
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2 style="text-align: center; color: var(--orange-secu); margin-bottom: 25px;">DEVIS RAPIDE 48H</h2>
+            <form class="contact-form" action="https://formspree.io" method="POST">
+                <input type="hidden" name="_subject" value="Nouveau Devis : raccordement-egout.fr">
+                <input type="hidden" name="_next" value="merci.html">
+                <input type="text" name="_gotcha" style="display:none">
+                
+                <input type="text" name="nom" placeholder="Votre nom complet" required>
+                <input type="email" name="email" placeholder="Votre adresse email" required>
+                <input type="text" name="ville" placeholder="Ville du chantier" required>
+                <textarea name="message" placeholder="Détails de votre projet (longueur, type de sol...)" rows="4" required></textarea>
+                <button type="submit">Envoyer ma demande</button>
+            </form>
+        </div>
+    </section>
+
+    <a href="tel:0600000000" class="btn-phone">📞 Appeler un expert</a>
+
+    <footer>&copy; 2024 raccordement-egout.fr - Tous droits réservés</footer>
+
+</body>
+</html>
